@@ -9,7 +9,7 @@ export default function Home() {
     <div className="w-full overflow-y-auto bg-black flex flex-col items-start justify-start pt-10 pl-4 sm:pl-10 md:pl-50 pr-4 sm:pr-10 md:pr-50 pb-20">
       //Headshot and Introduction
       <div className="flex flex-col gap-6 items-start w-full">
-        <img src="/ALAN-TAI-HEADSHOT-1.png" alt="Alan Tai" className="w-25 sm:w-25 h-35 sm:h-35 flex-shrink-0 rounded-full" />
+        <img src="/Alan Tai Headshot.png" alt="Alan Tai" className="w-50 sm:w-50 h-50 sm:h-50 flex-shrink-0 rounded" />
         <div className="w-full">
           <h1 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold">Hi, my name is Alan!</h1>
           <p className="text-gray-300 text-base leading-relaxed mt-4">
@@ -18,7 +18,6 @@ export default function Home() {
             What I did was develop a Warehouse Management System for Via Separations. We heavily increased their operational efficiency by expediting their inventory management, order processing, and traceability of products, 
             which you can read more about in my experiences below!
             I thoroughly enjoyed the consulting part of my co-op, and am looking forward to applying what I learned in future roles.
-            Currently, I am looking for <strong>Spring 2027 Co-ops and Summer 2027 Internships!</strong>
           </p>
 
           <h1 className="text-white text-1xl font-bold mt-6">Connect with me here:</h1>
